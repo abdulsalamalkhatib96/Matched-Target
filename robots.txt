@@ -1,0 +1,5 @@
+# Staging / review: HTML uses noindex,follow. Keep staging private.
+User-agent: *
+Allow: /
+# Enable sitemap discovery only after production approval:
+# Sitemap: https://matched.se/sitemap.xml

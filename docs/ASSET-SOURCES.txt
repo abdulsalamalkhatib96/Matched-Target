@@ -1,0 +1,17 @@
+MATCHED TARGET — legacy asset starter pack
+
+matched-logo-original.png: exact unmodified user-supplied transparent PNG, 600 x 132.
+All files ending -preview.webp are crops from user-supplied full-page screenshots (not original media-library images). Use for layout prototyping, and replace with full-resolution original assets before production if available. The crops are not AI-generated.
+The three office city photos are not verified photos of the company offices themselves. The ADM art is a historical release image, not a new product screenshot. Verify reuse rights before public deployment.
+
+Source media URLs discovered (download not verified):
+https://matched.se/wp-content/uploads/2020/09/matched-target-mission.jpg
+https://matched.se/wp-content/uploads/2020/09/matched-target-vision.jpg
+https://matched.se/wp-content/uploads/2020/09/matched-target-products.jpg
+https://matched.se/wp-content/uploads/2020/09/our-achievements.jpg
+https://matched.se/wp-content/uploads/2020/09/our-teams.jpg
+https://matched.se/wp-content/uploads/2021/02/Matched-target-footer.jpg
+
+Color samples from opaque pixels of the original logo: #221F1F, #D71F4F, #DC4779.
+
+New assets: inline SVG illustrations and ad format mockups are purpose-built for this redesign and are conceptual, not actual product screenshots. favicon.png is cropped from the supplied original brand mark. No generated photo purporting to depict real company offices or employees is included. All original reference screenshots are in docs/legacy-reference/.
