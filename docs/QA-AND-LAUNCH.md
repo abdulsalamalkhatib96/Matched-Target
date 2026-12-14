@@ -24,3 +24,8 @@
 - Original logo used without redesign; favicon cropped from the brand mark. Existing city photos and historical ADM artwork retained; dated stock backgrounds replaced with original SVG diagrams and conceptual ad-format mockups. No fake company-office or team photography, fabricated testimonials or invented live product screenshots.
 - Technology and ADM archive pages added; no separate authentication system or CMS included because the requested deliverable is a static HTML website.
 - Draft mode uses the contact data shown in legacy material and intentionally avoids unverified partnerships, guaranteed results, and current metrics.
+
+
+## Customer-facing editorial review
+
+Public website copy is written for publishers and advertisers. Verify ADM availability/access, pricing options, contact details and office addresses before final launch. First-five-year milestones are historical, not current totals. Obtain legal review of the website privacy notice and the company's advertising-service privacy policy before production. Forms prepare email for the visitor to send, not automatic server submission. Dashboard graphics are illustrative examples, not actual live product screenshots.
